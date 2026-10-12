@@ -83,7 +83,7 @@ python main.py
 
 ---
 
-## 🤖 Models Used
+## 🤖 Models Used:
 
 | Role | Model | Size |
 |------|-------|------|
