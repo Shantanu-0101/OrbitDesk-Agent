@@ -40,7 +40,7 @@ User Question
 
 ---
 
-## 📦 Project Structure
+## 📦 Project Structure:
 
 ```
 orbitdesk-agent/
@@ -62,14 +62,14 @@ orbitdesk-agent/
 
 ---
 
-## 🚀 Setup & Installation
+## 🚀 Setup & Installation:
 
 ### 1. Clone / open the project
 ```bash
 cd orbitdesk-agent
 ```
 
-### 2. Install dependencies
+### 2. Install dependencies:
 ```bash
 pip install -r requirements.txt
 ```
